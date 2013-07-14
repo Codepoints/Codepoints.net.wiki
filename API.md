@@ -30,16 +30,16 @@ cross-domain requests in newer browsers.
 
 A typical request has the following form:
 
-    ```http
+```http
     GET /api/v1/codepoint/1234?property=cp,na,age HTTP/1.1
     Host: codepoints.net
     Accept: application/json
     Accept-Language: en
-    ```
+```
 
 And the API response is shaped like this:
 
-    ```http
+```http
     HTTP/1.1 200 OK
     Date: Sun, 14 Jul 2013 20:19:19 GMT
     Access-Control-Allow-Origin: *
@@ -53,7 +53,7 @@ And the API response is shaped like this:
     Unicode-Version: 6.1.0
 
     {"cp":"4660","age":"3.0","na":"ETHIOPIC SYLLABLE SEE"}
-    ```
+```
 
 There are three note-worthy headers here:
 

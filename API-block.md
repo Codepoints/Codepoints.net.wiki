@@ -10,14 +10,14 @@ and `Basic_Latin` will all give the same result.
 
 A response looks like this:
 
-    ```json
+```json
     {
         "name": "Basic Latin",
         "first": "U+0000",
         "last": "U+007F",
         "next_block": "Latin-1 Supplement"
     }
-    ```
+```
 
 ## Additional HTTP Headers
 
@@ -30,3 +30,6 @@ A successful response will contain three to four `Link` headers:
 3.  `rel=prev` links to the previous block, if it exists.
 4.  `rel=next` links to the next block, if it exists.
 
+## Possible Errors
+
+1.  404 Not found: If the value for `{block}` is no recognized Unicode block.

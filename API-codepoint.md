@@ -12,13 +12,13 @@ properties to return:
 
 This request will return a JSON object with three fields:
 
-    ```json
+```json
     {
         "na": "The Unicode name",
         "age": "when the codepoint was added to Unicode",
         "gc": "the general category of this codepoint"
     }
-    ```
+```
 
 ## Additional HTTP Headers
 
