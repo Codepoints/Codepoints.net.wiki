@@ -19,12 +19,12 @@ cross-domain requests in newer browsers.
 * [[Request one codepoint|API-codepoint]]
 * [[Information about a Unicode block|API-block]]
 * [[Information about a Unicode plane|API-plane]]
-* [[Request a sample glyph|API-glyph]] (*This endpoint returns a PNG image.*)
+* [[Request a sample glyph|API-glyph]] ( *This endpoint returns a PNG image.* )
 * [[Request a codepoint’s name only|API-name]]
-* [[Value of a single property for all codepoints|API-property]] (*This endpoint returns a PNG image.*)
+* [[Value of a single property for all codepoints|API-property]] ( *This endpoint returns a PNG image.* )
 * [[Information about a script|API-script]]
-* [[Transform a string|API-transform]] (*e.g.*, uppercase, NFC, …)
-* [[Filter a string|API-filter]] (*e.g.*, by Unicode version or only uppercase letters)
+* [[Transform a string|API-transform]] ( *e.g.* , uppercase, NFC, …)
+* [[Filter a string|API-filter]] ( *e.g.* , by Unicode version or only uppercase letters)
 
 ## Example Request
 
