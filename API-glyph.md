@@ -14,8 +14,8 @@ A sample response image looks like this: [[API-glyph-sample.png]]
 ## Possible Errors
 
 In all cases a PNG image will be returned. It is the usual representation of
-an unknown Unicode codepoint, a question mark in a diamond. (The same as the
-main site’s favicon.)
+an unknown Unicode codepoint, a question mark in a diamond.
+[[API-glyph-error.png]] (The same as the main site’s favicon.)
 
 1.  400 Bad request: If the value for `{codepoint}` is not a valid hexadecimal
     number.
