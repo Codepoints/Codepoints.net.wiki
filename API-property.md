@@ -4,7 +4,7 @@ _This endpoint returns a PNG image._
 
 Template for this request:
 
-    http://codepoints.localhost/api/v1/property/{property}
+    http://codepoints.net/api/v1/property/{property}
 
 where `{property}` is one of the properties defined by Unicode. For a list of
 properties call the endpoint without a defined `{property}`.

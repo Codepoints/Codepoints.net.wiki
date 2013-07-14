@@ -4,7 +4,7 @@ _This endpoint returns a PNG image._
 
 Template for this request:
 
-    http://codepoints.localhost/api/v1/glyph/{codepoint}
+    http://codepoints.net/api/v1/glyph/{codepoint}
 
 where `{codepoint}` is a hexadecimal number. The response is a 16x16 pixel
 glyph as rendered on the main site.
