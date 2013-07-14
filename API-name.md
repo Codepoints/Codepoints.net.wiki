@@ -1,5 +1,4 @@
-
-# Request one Codepoint
+# Request a Codepoint’s Name
 
 Template for this request:
 
