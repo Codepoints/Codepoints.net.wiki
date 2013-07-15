@@ -2,7 +2,7 @@
 
 Template for this request:
 
-    http://codepoints.net/api/v1/codepoint/{codepoint}{?property*}
+    http://codepoints.net/api/v1/codepoint/{codepoint}{?property*}{?callback}
 
 where `{codepoint}` is a hexadecimal number and `{property}` is either
 no GET parameters at all (for full information) or a list of codepoint
@@ -19,6 +19,13 @@ This request will return a JSON object with three fields:
         "gc": "the general category of this codepoint"
     }
 ```
+`{?callback}` is an optional callback function name to perform a JSON-P
+request.
+
+## Response
+
+The response is a JSON object with property names as keys and properties of
+the codepoint as values.
 
 ## Additional HTTP Headers
 

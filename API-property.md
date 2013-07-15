@@ -9,6 +9,8 @@ Template for this request:
 where `{property}` is one of the properties defined by Unicode. For a list of
 properties call the endpoint without a defined `{property}`.
 
+## Response
+
 Images are 512 × 384 Pixel large. A sample response image for the property
 `block` looks like this:
 

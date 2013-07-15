@@ -2,11 +2,14 @@
 
 Template for this request:
 
-    http://codepoints.net/api/v1/block/{block}
+    http://codepoints.net/api/v1/block/{block}{?callback}
 
 where `{block}` is the case-insensitive name of a Unicode block. Spaces and
 underscores can be used as liked. That means, `Basic%20Latin`, `BasicLatin`
-and `Basic_Latin` will all give the same result.
+and `Basic_Latin` will all give the same result. `{?callback}` is an optional
+callback function name to perform a JSON-P request.
+
+## Response
 
 A response looks like this:
 

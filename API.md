@@ -12,7 +12,9 @@ draft specification. What this means concretely is detailed on the
 [[errors description page|API-Errors]].
 
 The API sends a [CORS](http://enable-cors.org/) header to allow true
-cross-domain requests in newer browsers.
+cross-domain requests in newer browsers. If the client cannot understand CORS
+headers, it can alternatively perform a [JSONP](http://www.json-p.org/)
+request by adding `?callback=function_name` to any JSON-responding API URL.
 
 ## The API Endpoints
 

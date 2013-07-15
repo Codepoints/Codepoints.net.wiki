@@ -2,9 +2,13 @@
 
 Template for this request:
 
-    http://codepoints.net/api/v1/name/{codepoint}
+    http://codepoints.net/api/v1/name/{codepoint}{?callback}
 
 where `{codepoint}` is a hexadecimal number.
+`{?callback}` is an optional callback function name to perform a JSON-P
+request.
+
+## Response
 
 The response is the name of the codepoint as string. An appended asterisk
 signifies, that this is *not* the value of the codepoint’s `na` field but

@@ -9,6 +9,8 @@ Template for this request:
 where `{codepoint}` is a hexadecimal number. The response is a 16x16 pixel
 glyph as rendered on the main site.
 
+## Response
+
 A sample response image looks like this: [[API-glyph-sample.png]]
 
 ## Possible Errors

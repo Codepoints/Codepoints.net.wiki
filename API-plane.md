@@ -2,12 +2,16 @@
 
 Template for this request:
 
-    http://codepoints.net/api/v1/plane/{plane}
+    http://codepoints.net/api/v1/plane/{plane}{?callback}
 
 where `{plane}` is the case-insensitive name of a Unicode plane. Spaces and
 underscores can be used as liked. That means, `Basic%20Multilingual%20Plane`,
 `BasicMultilingualPlane` and `Basic_Multilingual_Plane` will all give the same
 result.
+`{?callback}` is an optional callback function name to perform a JSON-P
+request.
+
+## Response
 
 A response looks like this:
 
