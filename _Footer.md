@@ -1,1 +1,1 @@
-[[HOME]] / [[API docs|API]]
+[[Home]] / [[API docs|API]]

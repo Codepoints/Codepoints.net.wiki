@@ -33,7 +33,7 @@ A successful response will contain three to four `Link` headers:
 
 ## Possible Errors
 
-1.  400 Bad request: If the value for `{codepoint}` is not a valid hexadecimal
+1.  400 Bad Request: If the value for `{codepoint}` is not a valid hexadecimal
     number.
-2.  404 Not found: If the value for `{codepoint}` is no recognized codepoint
+2.  404 Not Found: If the value for `{codepoint}` is no recognized codepoint
     (but a valid hexadecimal number).

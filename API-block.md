@@ -32,4 +32,4 @@ A successful response will contain three to four `Link` headers:
 
 ## Possible Errors
 
-1.  404 Not found: If the value for `{block}` is no recognized Unicode block.
+1.  404 Not Found: If the value for `{block}` is no recognized Unicode block.

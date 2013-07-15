@@ -17,9 +17,9 @@ In all cases a PNG image will be returned. It is the usual representation of
 an unknown Unicode codepoint, a question mark in a diamond.
 [[API-glyph-error.png]] (The same as the main site’s favicon.)
 
-1.  400 Bad request: If the value for `{codepoint}` is not a valid hexadecimal
+1.  400 Bad Request: If the value for `{codepoint}` is not a valid hexadecimal
     number.
-2.  404 Not found: If the value for `{codepoint}` has no associated image
+2.  404 Not Found: If the value for `{codepoint}` has no associated image
     (but is a valid hexadecimal number). This says nothing about whether the
     codepoint exists or not! use [[the codepoint|API-codepoint]] or
     [[name|API-name]] endpoints for this.

@@ -37,4 +37,4 @@ A successful response will contain two to three `Link` headers:
 
 ## Possible Errors
 
-1.  404 Not found: If the value for `{plane}` is no recognized Unicode plane.
+1.  404 Not Found: If the value for `{plane}` is no recognized Unicode plane.

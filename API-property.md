@@ -22,5 +22,5 @@ first three planes. Unassigned codepoints remain transparent.
 
 Errors return a JSON response.
 
-1.  400 Bad request: If the value for `{property}` is not a recognized Unicode
+1.  400 Bad Request: If the value for `{property}` is not a recognized Unicode
     property.
