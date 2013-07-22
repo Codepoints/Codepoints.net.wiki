@@ -16,7 +16,7 @@ a composition from `na1` and/or an alias name.
 
 ## Additional HTTP Headers
 
-If the request does not contain the `Accept: application/json` header, the
+If the request does not contain the `Accept: application/json` header or a `{?callback}` parameter, the
 response will be `text/plain`.
 
 ## Possible Errors
