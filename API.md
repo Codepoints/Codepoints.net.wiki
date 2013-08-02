@@ -13,7 +13,7 @@ draft specification. What this means concretely is detailed on the
 
 The API sends a [CORS](http://enable-cors.org/) header to allow true
 cross-domain requests in newer browsers. If the client cannot understand CORS
-headers, it can alternatively perform a [JSONP](http://www.json-p.org/)
+headers, it can alternatively perform a [[JSON-P|API-JSON-P]]
 request by adding `?callback=function_name` to any JSON-responding API URL.
 
 ## The API Endpoints
@@ -27,6 +27,7 @@ request by adding `?callback=function_name` to any JSON-responding API URL.
 * [[Information about a script|API-script]]
 * [[Transform a string|API-transform]] ( *e.g.* , uppercase, NFC, …)
 * [[Filter a string|API-filter]] ( *e.g.* , by Unicode version or only uppercase letters)
+* [[Search for codepoints|API-search]]
 
 ## Example Request
 
