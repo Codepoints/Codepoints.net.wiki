@@ -5,7 +5,7 @@ Template for this request:
     http://codepoints.net/api/v1/name/{codepoint}{?callback}
 
 where `{codepoint}` is a hexadecimal number.
-`{?callback}` is an optional callback function name to perform a JSON-P
+`{?callback}` is an optional callback function name to perform a [[JSON-P|API-JSON-P]]
 request.
 
 ## Response

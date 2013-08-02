@@ -7,7 +7,7 @@ Template for this request:
 where `{block}` is the case-insensitive name of a Unicode block. Spaces and
 underscores can be used as liked. That means, `Basic%20Latin`, `BasicLatin`
 and `Basic_Latin` will all give the same result. `{?callback}` is an optional
-callback function name to perform a JSON-P request.
+callback function name to perform a [[JSON-P|API-JSON-P]] request.
 
 ## Response
 

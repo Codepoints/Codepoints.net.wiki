@@ -9,7 +9,7 @@ codes](http://unicode.org/iso15924/iso15924-codes.html) of interest, *e.g.,*
 `Latn` for Latin or `Arab` for Arabic. More codes are separated by comma. The
 case is significant, that is, the first letter of every script must be
 upper-case, the three following must be lower-case.
-`{?callback}` is an optional callback function name to perform a JSON-P
+`{?callback}` is an optional callback function name to perform a [[JSON-P|API-JSON-P]]
 request.
 
 ## Response

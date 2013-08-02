@@ -19,7 +19,7 @@ This request will return a JSON object with three fields:
         "gc": "the general category of this codepoint"
     }
 ```
-`{?callback}` is an optional callback function name to perform a JSON-P
+`{?callback}` is an optional callback function name to perform a [[JSON-P|API-JSON-P]]
 request.
 
 ## Response

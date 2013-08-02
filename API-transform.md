@@ -6,7 +6,7 @@ Template for this request:
     http://codepoints.net/api/v1/transform/{action}/{data}{?callback}
 
 where `{action}` is a transformation and `{data}` is an UTF-8 encoded string.
-`{?callback}` is an optional callback function name to perform a JSON-P
+`{?callback}` is an optional callback function name to perform a [[JSON-P|API-JSON-P]]
 request. Possible actions can be queried by omitting `{action}` and `{data}`
 and examining the `actions` field of the responded JSON object.
 

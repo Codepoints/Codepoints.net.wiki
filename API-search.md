@@ -7,7 +7,7 @@ Template for this request:
 with `{?properties}` one or several key/value pairs of Unicode properties or
 `int` for decimal codepoint values or `q` for free text search. This API
 exposes the functionality of the main site’s search.
-`{?callback}` is an optional callback function name to perform a JSON-P
+`{?callback}` is an optional callback function name to perform a [[JSON-P|API-JSON-P]]
 request.
 
 ## Response

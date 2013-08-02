@@ -18,7 +18,7 @@ Properties can appear more than once, but must then have a `[]` appended:
 
     ?age[]=1.1&age[]=2.0&gc![]=Nd&gc![]=No
 
-`{?callback}` is an optional callback function name to perform a JSON-P
+`{?callback}` is an optional callback function name to perform a [[JSON-P|API-JSON-P]]
 request.
 
 ## Response
