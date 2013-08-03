@@ -22,3 +22,15 @@ If you append the parameter `callback`, the response will be valid JavaScript:
 returns
 
     foo({"na":"LATIN SMALL LETTER V"});
+
+## Callback Function Name
+
+Please note, that not all JavaScript function names are allowed by the API.
+The callback must have the form `[_\$a-zA-Z][_\$\.a-zA-Z0-9]*`, that is, starting
+with `$`, `_` or an ASCII letter and followed by the same or numbers.
+
+    ?callback=my_func   // valid
+    ?callback=mÿ_func   // invalid (but valid JS)
+    ?callback=$.consume // valid
+    ?callback=_         // valid
+    ?callback=1abc      // invalid (invalid JS, too)
