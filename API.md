@@ -1,5 +1,7 @@
 # The Codepoints API
 
+## A RESTful Interface to Unicode Data
+
 The API of Codepoints.net can be reached at
 
     http://codepoints.net/api/v1/
