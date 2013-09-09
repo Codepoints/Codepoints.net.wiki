@@ -1,4 +1,4 @@
-# Request a Sample Glyph
+# Show one Property for All Codepoints
 
 _This endpoint returns a PNG image._
 
