@@ -13,11 +13,11 @@ properties to return:
 This request will return a JSON object with three fields:
 
 ```json
-    {
-        "na": "The Unicode name",
-        "age": "when the codepoint was added to Unicode",
-        "gc": "the general category of this codepoint"
-    }
+{
+    "na": "The Unicode name",
+    "age": "when the codepoint was added to Unicode",
+    "gc": "the general category of this codepoint"
+}
 ```
 `{?callback}` is an optional callback function name to perform a [[JSON-P|API-JSON-P]]
 request.
