@@ -36,28 +36,28 @@ request by adding `?callback=function_name` to any JSON-responding API URL.
 A typical request has the following form:
 
 ```http
-    GET /api/v1/codepoint/1234?property=cp,na,age HTTP/1.1
-    Host: codepoints.net
-    Accept: application/json
-    Accept-Language: en
+GET /api/v1/codepoint/1234?property=cp,na,age HTTP/1.1
+Host: codepoints.net
+Accept: application/json
+Accept-Language: en
 ```
 
 And the API response is shaped like this:
 
 ```http
-    HTTP/1.1 200 OK
-    Date: Sun, 14 Jul 2013 20:19:19 GMT
-    Access-Control-Allow-Origin: *
-    Content-Language: en
-    Content-Type: application/json; charset=UTF-8
-    Last-Modified: Mon, 08 Jul 2013 23:21:20 +0200
-    Link: <http://codepoints.net/U+1234>; rel=alternate
-    Link: <http://codepoints.net/api/v1/block/ethiopic>; rel=up
-    Link: <http://codepoints.net/api/v1/codepoint/1235>; rel=next
-    Link: <http://codepoints.net/api/v1/codepoint/1233>; rel=prev
-    Unicode-Version: 6.1.0
+HTTP/1.1 200 OK
+Date: Sun, 14 Jul 2013 20:19:19 GMT
+Access-Control-Allow-Origin: *
+Content-Language: en
+Content-Type: application/json; charset=UTF-8
+Last-Modified: Mon, 08 Jul 2013 23:21:20 +0200
+Link: <http://codepoints.net/U+1234>; rel=alternate
+Link: <http://codepoints.net/api/v1/block/ethiopic>; rel=up
+Link: <http://codepoints.net/api/v1/codepoint/1235>; rel=next
+Link: <http://codepoints.net/api/v1/codepoint/1233>; rel=prev
+Unicode-Version: 6.1.0
 
-    {"cp":"4660","age":"3.0","na":"ETHIOPIC SYLLABLE SEE"}
+{"cp":"4660","age":"3.0","na":"ETHIOPIC SYLLABLE SEE"}
 ```
 
 There are three note-worthy headers here:
