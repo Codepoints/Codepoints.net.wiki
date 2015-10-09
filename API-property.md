@@ -11,10 +11,10 @@ properties call the endpoint without a defined `{property}`.
 
 ## Response
 
-Images are 512 × 384 Pixel large. A sample response image for the property
+Images are 256 × 768 Pixel large. A sample response image for the property
 `block` looks like this:
 
-[[API-property-sample.png]]
+![sample image](https://codepoints.net/api/v1/property/blk)
 
 Every pixel corresponds to one codepoint. U+0000 is in the upper left corner,
 then it goes from left to right and top to bottom for all codepoints in the
