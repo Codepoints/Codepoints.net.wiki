@@ -6,14 +6,15 @@ something like this:
 
 ```json
     {
-        "problemType": "http://codepoints.net/api/v1/problem/not_found",
-        "title": "Not a block"
+        "type": "http://codepoints.net/api/v1/problem/not_found",
+        "title": "Not a block",
+        "status": 404
     }
 ```
 
-The `problemType` and `title` fields are always present. They categorize
+The `type`, `title` and `status` fields are always present. They categorize
 the error. Additional information is available under the URL given in
-`problemType`.
+`type`.
 
 There might be other fields present in the response, such as `description` or
 an URI template for correct API calls.
