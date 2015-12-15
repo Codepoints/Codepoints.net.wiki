@@ -30,6 +30,7 @@ request by adding `?callback=function_name` to any JSON-responding API URL.
 * [[Transform a string|API-transform]] ( *e.g.* , uppercase, NFC, …)
 * [[Filter a string|API-filter]] ( *e.g.* , by Unicode version or only uppercase letters)
 * [[Search for codepoints|API-search]]
+* [[oEmbed endpoint|API-oembed]]
 
 ## Example Request
 
