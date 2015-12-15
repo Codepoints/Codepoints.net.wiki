@@ -18,3 +18,9 @@ the error. Additional information is available under the URL given in
 
 There might be other fields present in the response, such as `description` or
 an URI template for correct API calls.
+
+The [Problem Details
+RFC](https://www.ietf.org/archive/id/draft-ietf-appsawg-http-problem-02.txt)
+states, that the content type of the response should be
+`application/problem+json` in case of error. If you want to receive this
+content type, please add it to the `Accept` header of your request.

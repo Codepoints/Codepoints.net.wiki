@@ -9,7 +9,7 @@ The API of Codepoints.net can be reached at
 It is a REST API giving access to Unicode data. Mostly,
 [JSON](http://json.org) will be returned. In the case of an error the
 API adheres to the
-[Problem Details for HTTP APIs](https://www.ietf.org/archive/id/draft-ietf-appsawg-http-problem-01.txt)
+[Problem Details for HTTP APIs](https://www.ietf.org/archive/id/draft-ietf-appsawg-http-problem-02.txt)
 draft specification. What this means concretely is detailed on the
 [[errors description page|API-Errors]].
 
